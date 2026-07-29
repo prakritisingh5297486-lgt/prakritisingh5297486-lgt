@@ -76,7 +76,7 @@ A complete hostel management application with student registration, room allocat
 <p align="center">
   <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=prakritisingh5297486-lgt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-  <img width="49%" src="https://streak-stats.demolab.com?user=prakritisingh5297486-lgt&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=prakritisingh5297486-lgt&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
