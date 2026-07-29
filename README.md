@@ -89,16 +89,6 @@ A complete hostel management application with student registration, room allocat
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&no-frame=true&margin-w=10&margin-h=10"/>
-
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="left">
