@@ -74,28 +74,14 @@ A complete hostel management application with student registration, room allocat
 ## 📊 GitHub Stats
 
 <p align="center">
+  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=prakritisingh5297486-lgt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prakritisingh5297486-lgt&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=prakritisingh5297486-lgt&theme=tokyonight&hide_border=true"/>
-
+  <img width="49%" src="https://streak-stats.demolab.com?user=prakritisingh5297486-lgt&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prakritisingh5297486-lgt&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img width="42%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=prakritisingh5297486-lgt&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
----
-## 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=prakritisingh5297486-lgt&theme=algolia&no-frame=true&margin-w=10&margin-h=10"/>
-
-</p>
-
----
 
 ## 🌐 Connect With Me
 
